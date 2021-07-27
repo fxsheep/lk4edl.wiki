@@ -1,5 +1,5 @@
 ## restart-pblpatch-sdboot 
-This branch uses alephsecurity's PBL remap hotpatch method to disable secure boot, and restart PBL to perform a warm boot.  
+This branch uses alephsecurity's PBL remap method to disable secure boot, and restart PBL to perform a warm boot.  
 There's an additional patch to force PBL to boot from external SDCard.  
 
 ## restart 
